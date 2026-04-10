@@ -41,7 +41,7 @@ if ($_SERVER['REQUEST_METHOD']=='POST') {
             <div class="form-group"><label>Password</label><input type="password" name="password" class="form-control" placeholder="Masukkan password" required></div>
             <button type="submit" class="btn btn-navy btn-block">Login</button>
         </form>
-        <p class="auth-footer">Belum punya akun? <a href="register.php" class="link-amber">Daftar</a></p>
+        <p class="auth-footer">Belum punya akun? <a href="register.php" class="link-amber">Daftar Anggota</a> · <a href="register_admin.php" class="link-amber">Daftar Admin</a></p>
         <div class="demo-info">Demo: admin/admin123 &nbsp;|&nbsp; budi/budi123</div>
     </div>
 </div>

@@ -16,7 +16,10 @@ $list=fetch_all(query("SELECT * FROM anggota ORDER BY id_anggota DESC"));
 <div class="container">
     <div class="page-header">
         <h1>👥 Kelola Anggota</h1>
-        <a href="anggota_tambah.php" class="btn btn-navy btn-sm">+ Tambah Anggota</a>
+        <div style="display:flex;gap:8px;">
+            <a href="../dashboard_admin.php" class="btn btn-secondary btn-sm">← Dashboard</a>
+            <a href="anggota_tambah.php" class="btn btn-navy btn-sm">+ Tambah Anggota</a>
+        </div>
     </div>
     <?php if(isset($_SESSION['success'])): ?><div class="alert alert-success"><?php echo $_SESSION['success']; unset($_SESSION['success']); ?></div><?php endif; ?>
     <div class="card">

@@ -38,6 +38,7 @@ $terbaru = fetch_all(query("SELECT p.*,a.nama,a.kelas,b.judul FROM peminjaman p 
             <a href="admin/buku.php" class="menu-item"><span class="menu-icon">📖</span>Kelola Buku</a>
             <a href="admin/anggota.php" class="menu-item"><span class="menu-icon">👥</span>Kelola Anggota</a>
             <a href="admin/transaksi.php" class="menu-item"><span class="menu-icon">📋</span>Kelola Transaksi</a>
+            <a href="admin/transaksi_kembali.php" class="menu-item"><span class="menu-icon">↩️</span>Kembalikan Buku</a>
         </div>
     </div>
     <div class="card">

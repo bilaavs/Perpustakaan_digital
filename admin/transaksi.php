@@ -16,7 +16,7 @@ $list=fetch_all(query("SELECT p.*,a.nama,a.kelas,b.judul FROM peminjaman p JOIN 
     </div>
 </nav>
 <div class="container">
-    <div class="page-header"><h1>📋 Kelola Transaksi</h1></div>
+    <div class="page-header"><h1>📋 Kelola Transaksi</h1><a href="../dashboard_admin.php" class="btn btn-secondary btn-sm">← Dashboard</a></div>
     <?php if(isset($_SESSION['success'])): ?><div class="alert alert-success"><?php echo $_SESSION['success']; unset($_SESSION['success']); ?></div><?php endif; ?>
     <div style="display:flex;gap:6px;margin-bottom:14px;">
         <a href="transaksi.php" class="btn btn-sm <?php echo !$filter?'btn-navy':'btn-secondary'; ?>">Semua</a>

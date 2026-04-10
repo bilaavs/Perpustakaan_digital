@@ -130,7 +130,7 @@ body {
 .card-header h2 { font-size:14px; font-weight:600; color:#1a1a2e; display:flex; align-items:center; gap:6px; }
 
 /* ── MENU GRID ── */
-.menu-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; }
+.menu-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; }
 
 .menu-item {
     background:#f7f4ee;

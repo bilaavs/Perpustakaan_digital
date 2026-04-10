@@ -18,7 +18,10 @@ $list=fetch_all(query("SELECT * FROM buku $where ORDER BY id_buku DESC"));
 <div class="container">
     <div class="page-header">
         <h1>📖 Kelola Buku</h1>
-        <a href="buku_tambah.php" class="btn btn-navy btn-sm">+ Tambah Buku</a>
+        <div style="display:flex;gap:8px;">
+            <a href="../dashboard_admin.php" class="btn btn-secondary btn-sm">← Dashboard</a>
+            <a href="buku_tambah.php" class="btn btn-navy btn-sm">+ Tambah Buku</a>
+        </div>
     </div>
     <?php if(isset($_SESSION['success'])): ?><div class="alert alert-success"><?php echo $_SESSION['success']; unset($_SESSION['success']); ?></div><?php endif; ?>
     <div class="card">

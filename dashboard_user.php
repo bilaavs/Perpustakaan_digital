@@ -35,7 +35,6 @@ $colors = ['🔵','🔴','🟢','🟠','🟣','🟡','🟤','🔶','🔷'];
     <div class="card">
         <div class="card-header">
             <h2>📋 Buku Dipinjam</h2>
-            <a href="user/kembali.php" class="btn btn-warning btn-sm">↩ Kembalikan</a>
         </div>
         <table>
             <thead><tr><th>Judul</th><th>Tgl Pinjam</th><th>Jatuh Tempo</th><th>Status</th></tr></thead>
